@@ -216,9 +216,9 @@ main { padding: 0 var(--gutter); }
 .strip:hover { transform: rotate(0deg) scale(1.02); }
 .strip-word { font-weight: 900; font-size: clamp(2rem, 1.4rem + 2vw, 3.25rem); letter-spacing: 0.04em; text-transform: uppercase; line-height: 1; }
 .strip-items { flex: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(0.6rem, 2vw, 1.5rem); }
-.strip-item { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
-.strip-item img { height: clamp(64px, 9vw, 104px); width: 100%; object-fit: contain; }
-.strip-note { font-family: var(--font-hand); font-weight: 600; font-size: 1.45rem; line-height: 1; }
+.strip-item { display: flex; flex-direction: column; align-items: center; gap: 0; }
+.strip-item img { height: clamp(64px, 9vw, 104px); width: 100%; object-fit: contain; object-position: center bottom; }
+.strip-note { font-family: var(--font-hand); font-weight: 600; font-size: 1.45rem; line-height: 1; margin-top: -0.15rem; }
 @media (max-width: 700px) {
   .hero { grid-template-columns: minmax(0, 1fr); padding: 0 1.25rem 1.5rem; border-width: 10px; text-align: center; }
   .hero-pic .slot.has-image img, .note-hi { transform: none; }
