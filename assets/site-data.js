@@ -35,7 +35,7 @@ window.BENTHAM_FOX = {
 
   images: {
     homeMeet: {
-      src: "assets/img/bentham-fox-bust-cutout.webp",
+      src: "assets/img/home-fox-paws.webp",
       alt: "",
       slot: "Picture of Bentham Fox goes here",
       size: "Square, 1200 x 1200 px"

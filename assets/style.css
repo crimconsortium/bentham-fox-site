@@ -199,9 +199,9 @@ main { padding: 0 var(--gutter); }
   background: #fff; border: 12px solid var(--ink); border-radius: 38px; transform: rotate(-1deg); overflow: hidden;
 }
 .hero-pic { position: relative; display: block; text-decoration: none; color: var(--ink); }
-.hero-pic .slot.has-image img { object-fit: cover; object-position: 50% 40%; transform: translateY(7%); }
+.hero-pic .slot.has-image img { object-fit: cover; object-position: 50% 100%; }
 .hero-pic .slot { border-radius: 0; }
-.note-hi { position: absolute; inset: 0; width: 100%; height: 100%; transform: translateY(7%); overflow: visible; }
+.note-hi { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .note-hi path { fill: #fff; stroke: var(--ink); stroke-width: 11; stroke-linejoin: round; }
 .note-hi text { fill: var(--ink); font-family: var(--font-hand); font-weight: 600; font-size: 118px; text-anchor: middle; }
 .hero h1 { font-size: clamp(2.6rem, 1rem + 5.4vw, 5.25rem); line-height: 0.95; letter-spacing: 0.02em; margin: 0 0 1rem; }
@@ -221,8 +221,8 @@ main { padding: 0 var(--gutter); }
 /* Center the mug cup, not the handle, over its word */
 .strip-mug img { transform: translateX(13%); }
 @media (max-width: 700px) {
-  .hero { grid-template-columns: minmax(0, 1fr); padding: 0 1.25rem 1.5rem; border-width: 10px; text-align: center; }
-  .hero-pic .slot.has-image img, .note-hi { transform: none; }
+  .hero-pic { margin-bottom: 0.9rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); padding: 1.75rem 1.25rem 1.5rem; border-width: 10px; text-align: center; }
   .strip { flex-direction: column; padding: 1.1rem 0.9rem; }
   .strip-items { width: 100%; }
 }
