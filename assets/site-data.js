@@ -34,12 +34,6 @@ window.BENTHAM_FOX = {
   currency: "USD",
 
   images: {
-    logo: {
-      src: "assets/img/logo.jpg",
-      alt: "Bentham Fox",
-      slot: "Bentham Fox logo goes here",
-      size: "400 x 400 px PNG"
-    },
     homeMeet: {
       src: "assets/img/bentham-fox-bust-cutout.webp",
       alt: "",

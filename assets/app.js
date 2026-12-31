@@ -31,7 +31,7 @@
     ]);
   }
 
-  // Fixed slots written into the pages (logo, home stickers, about picture).
+  // Fixed slots written into the pages (home fox, about picture).
   var images = data.images || {};
   Array.prototype.forEach.call(document.querySelectorAll('[data-slot]'), function (box) {
     var cfg = images[box.getAttribute('data-slot')];
