@@ -219,9 +219,8 @@ main { padding: 0 var(--gutter); }
 .strip-item { display: flex; flex-direction: column; align-items: center; gap: 0; }
 .strip-item img { height: clamp(64px, 9vw, 104px); width: 100%; object-fit: contain; object-position: center bottom; }
 .strip-note { font-family: var(--font-hand); font-weight: 600; font-size: 1.45rem; line-height: 1; margin-top: -0.15rem; }
-/* The mug: center the cup, not the handle, over its word, and lift the word because it has no tall letters */
-.strip-mug img { transform: translateX(11%) scale(0.86); transform-origin: center bottom; }
-.strip-mug .strip-note { margin-top: -0.35rem; }
+/* Center the mug cup, not the handle, over its word */
+.strip-mug img { transform: translateX(13%); }
 @media (max-width: 700px) {
   .hero { grid-template-columns: minmax(0, 1fr); padding: 0 1.25rem 1.5rem; border-width: 10px; text-align: center; }
   .hero-pic .slot.has-image img, .note-hi { transform: none; }
