@@ -41,15 +41,9 @@ window.BENTHAM_FOX = {
       size: "400 x 400 px PNG"
     },
     homeMeet: {
-      src: "assets/img/bentham-fox-bust.jpg",
+      src: "assets/img/bentham-fox-bust-cutout.webp",
       alt: "",
       slot: "Picture of Bentham Fox goes here",
-      size: "Square, 1200 x 1200 px"
-    },
-    homeShop: {
-      src: "assets/img/merch.jpg",
-      alt: "",
-      slot: "Picture of the merch goes here",
       size: "Square, 1200 x 1200 px"
     },
     aboutPortrait: {
@@ -84,46 +78,68 @@ window.BENTHAM_FOX = {
       status: "coming-soon"
     },
     {
-      id: "hoodie",
-      name: "Bentham Fox Portrait Hoodie",
-      intro: "The fox on a warm hoodie. Useful, and therefore good.",
-      price: 30,
-      image: "assets/img/products/hoodie.jpg",
-      imageAlt: "Black hoodie with a photo of Bentham Fox, outlined in white, printed on the chest",
-      slot: "Hoodie artwork goes here",
-      buyUrl: "",
-      status: "coming-soon"
-    },
-    {
-      id: "hoodie-face",
-      name: "Bentham Fox Face Hoodie",
-      intro: "Just the face and the hat, on something warm.",
-      price: 30,
-      image: "assets/img/products/hoodie-face.jpg",
-      imageAlt: "Black hoodie with a photo of the face of Bentham Fox in his straw hat printed on the chest",
-      slot: "Face hoodie artwork goes here",
-      buyUrl: "",
-      status: "coming-soon"
-    },
-    {
-      id: "hat",
-      name: "Bentham Fox Hat",
-      intro: "His face, printed on the front. Straw hat not included.",
-      price: 18,
-      image: "assets/img/products/hat.jpg",
-      imageAlt: "Black cap with a photo of the face of Bentham Fox in his straw hat, printed on the front",
-      slot: "Hat artwork goes here",
+      id: "mug-portrait",
+      name: "Bentham Fox Portrait Mug",
+      intro: "For the coffee that the calculation of pleasure and pain requires.",
+      price: 11,
+      image: "assets/img/products/mug-portrait.jpg",
+      imageAlt: "Black mug with a photo of Bentham Fox in his straw hat, black coat and white cravat, outlined in white",
+      slot: "Portrait mug artwork goes here",
       buyUrl: "",
       status: "coming-soon"
     },
     {
       id: "mug",
-      name: "Bentham Fox Mug",
-      intro: "For the coffee that the calculation of pleasure and pain requires.",
+      name: "Bentham Fox Face Mug",
+      intro: "He watches while you drink.",
       price: 11,
       image: "assets/img/products/mug.jpg",
       imageAlt: "Black mug with a photo of the face of Bentham Fox in his straw hat",
-      slot: "Mug artwork goes here",
+      slot: "Face mug artwork goes here",
+      buyUrl: "",
+      status: "coming-soon"
+    },
+    {
+      id: "notebook",
+      name: "Bentham Fox Portrait Notebook",
+      intro: "Spiral bound, with 120 lined pages for field notes and reforms.",
+      price: 13,
+      image: "assets/img/products/notebook.jpg",
+      imageAlt: "Black spiral notebook with a photo of Bentham Fox, outlined in white, printed on the cover",
+      slot: "Notebook artwork goes here",
+      buyUrl: "",
+      status: "coming-soon"
+    },
+    {
+      id: "notebook-face",
+      name: "Bentham Fox Face Notebook",
+      intro: "Just the face and the hat, keeping an eye on your notes.",
+      price: 13,
+      image: "assets/img/products/notebook-face.jpg",
+      imageAlt: "Black spiral notebook with a photo of the face of Bentham Fox in his straw hat printed on the cover",
+      slot: "Face notebook artwork goes here",
+      buyUrl: "",
+      status: "coming-soon"
+    },
+    {
+      id: "tote",
+      name: "Bentham Fox Portrait Tote",
+      intro: "Carries books, papers and other outputs.",
+      price: 20,
+      image: "assets/img/products/tote.jpg",
+      imageAlt: "Black tote bag with a photo of Bentham Fox, outlined in white, printed on the front",
+      slot: "Tote artwork goes here",
+      buyUrl: "",
+      status: "coming-soon"
+    },
+    {
+      id: "tote-face",
+      name: "Bentham Fox Face Tote",
+      intro: "Just the face and the hat, with room for groceries.",
+      price: 20,
+      image: "assets/img/products/tote-face.jpg",
+      imageAlt: "Black tote bag with a photo of the face of Bentham Fox in his straw hat printed on the front",
+      slot: "Face tote artwork goes here",
       buyUrl: "",
       status: "coming-soon"
     },
@@ -146,17 +162,6 @@ window.BENTHAM_FOX = {
       image: "assets/img/products/sticker-face.jpg",
       imageAlt: "Sticker of the face of Bentham Fox in his straw hat, cut out with no border",
       slot: "Face sticker artwork goes here",
-      buyUrl: "",
-      status: "coming-soon"
-    },
-    {
-      id: "tote",
-      name: "Bentham Fox Tote",
-      intro: "Carries books, papers and other outputs.",
-      price: 20,
-      image: "assets/img/products/tote.jpg",
-      imageAlt: "Black tote bag with a photo of Bentham Fox, outlined in white, printed on the front",
-      slot: "Tote artwork goes here",
       buyUrl: "",
       status: "coming-soon"
     }
