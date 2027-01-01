@@ -158,6 +158,17 @@ window.BENTHAM_FOX = {
       slot: "Face sticker artwork goes here",
       buyUrl: "https://shop.benthamfox.com/products/bentham-fox-face-sticker",
       status: "coming-soon"
+    },
+    {
+      id: "magnet-crimrxiv",
+      name: "CrimRxiv Magnet",
+      intro: "The CrimRxiv logo in orange on white, 3 x 3 in. CrimRxiv is the open-access hub and repository for criminology.",
+      price: 6,
+      image: "assets/img/products/magnet-crimrxiv.jpg",
+      imageAlt: "Square white magnet with the orange CrimRxiv logo",
+      slot: "Magnet artwork goes here",
+      buyUrl: "https://shop.benthamfox.com/products/crimrxiv-magnet",
+      status: "coming-soon"
     }
   ],
 
